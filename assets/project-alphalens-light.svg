@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="472" height="196" viewBox="0 0 472 196" role="img" aria-label="锐见投研 AlphaLens Live Demo">
+  <title>锐见投研 (AlphaLens) · AI 算力产业链投研 Agent 平台</title>
+  <rect x="1" y="1" width="470" height="194" rx="14" fill="#ffffff" stroke="#dde2f2" stroke-width="1.2"/>
+  <rect x="1" y="1" width="470" height="4" rx="2" fill="#4338ca"/>
+
+  <!-- Geometric AlphaLens Logo -->
+  <g transform="translate(24, 24)">
+    <rect width="40" height="40" rx="11" fill="#4338ca"/>
+    <circle cx="20" cy="20" r="12" fill="none" stroke="#c7d2fe" stroke-width="2"/>
+    <polygon points="20,10 29,26 11,26" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round"/>
+    <circle cx="20" cy="21.5" r="2.4" fill="#ffffff"/>
+  </g>
+
+  <text x="78" y="42" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" font-weight="700" fill="#0f172a">锐见投研 · AlphaLens</text>
+  <text x="78" y="62" font-family="ui-monospace,'SF Mono',Menlo,sans-serif" font-size="11.5" font-weight="600" fill="#4338ca">AI COMPUTE RESEARCH WORKBENCH</text>
+
+  <text x="24" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="13.5" fill="#475569">AI 算力产业链投研工作台：K 线均线分析、算力芯片簇敞口</text>
+  <text x="24" y="116" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="13.5" fill="#475569">诊断、证据化研报生成与 86 条反幻觉基准评测中心。</text>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11.5" font-weight="600">
+    <rect x="24" y="142" width="102" height="26" rx="13" fill="#eef2ff" stroke="#c7d2fe"/>
+    <text x="75" y="159" text-anchor="middle" fill="#3730a3">Planner 研究</text>
+
+    <rect x="134" y="142" width="102" height="26" rx="13" fill="#eef2ff" stroke="#c7d2fe"/>
+    <text x="185" y="159" text-anchor="middle" fill="#3730a3">证据链防幻觉</text>
+
+    <rect x="244" y="142" width="94" height="26" rx="13" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="291" y="159" text-anchor="middle" fill="#334155">86 条评测</text>
+
+    <rect x="356" y="142" width="92" height="26" rx="13" fill="#4338ca"/>
+    <text x="402" y="159" text-anchor="middle" fill="#ffffff">在线体验 ↗</text>
+  </g>
+</svg>
